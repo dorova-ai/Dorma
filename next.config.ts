@@ -6,8 +6,8 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  basePath: "/dorma",
-  assetPrefix: "/dorma/",
+  basePath: "/Dorma",
+assetPrefix: "/Dorma/",
 };
 
 export default nextConfig;
